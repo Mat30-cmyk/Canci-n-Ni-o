@@ -1,0 +1,41 @@
+body {
+    background: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 40px;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 18px;
+    background: #0dc803;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;
+}
+
+#contenedorLetra {
+    margin: 30px auto;
+    width: 80%;
+    max-width: 600px;
+    font-size: 22px;
+    line-height: 35px;
+    height: 240px;
+    overflow: hidden;
+    position: relative;
+    padding-right: 10px;
+}
+
+.linea {
+    opacity: 0.3;
+    transition: all 0.3s ease;
+}
+
+.linea.activa {
+    opacity: 1;
+    color: #0dc803;
+    font-weight: bold;
+    transform: scale(1.08);
+}
